@@ -1,0 +1,13 @@
+Test Case ID,Module,Scenario,Preconditions,Steps,Expected Result,Priority,Execution Status
+EC-001,Login,Login with valid credentials,Registered test account,"Enter valid email and password; select Login","User is authenticated and redirected to the expected page",High,Not Executed
+EC-002,Login,Reject invalid password,Registered test account,"Enter registered email and incorrect password; select Login","Clear validation message appears and user remains unauthenticated",High,Not Executed
+EC-003,Search,Search for an existing product,Product catalogue contains the item,"Enter product keyword in search; submit","Relevant matching products are displayed",Medium,Not Executed
+EC-004,Search,Handle search with no matches,Application is available,"Search for a unique non-existent term","No-results state is displayed with a useful recovery option",Medium,Not Executed
+EC-005,Product Details,Open a product detail page,Product is available,"Select a product from listing","Correct product name, price, images and availability are displayed",High,Not Executed
+EC-006,Cart,Add an available product to cart,Product is available,"Open product; select Add to Cart","Cart count and cart contents update correctly",High,Not Executed
+EC-007,Cart,Update product quantity,Cart contains an item,"Increase and decrease quantity","Quantity and subtotal update correctly; invalid quantity is prevented",High,Not Executed
+EC-008,Cart,Remove product from cart,Cart contains an item,"Select Remove","Item is removed and cart total recalculates",Medium,Not Executed
+EC-009,Checkout,Validate required address fields,User is signed in and cart has an item,"Proceed to checkout; leave required address fields empty; submit","Required-field validation is shown and checkout does not proceed",High,Not Executed
+EC-010,Checkout,Verify order total calculation,Cart contains known item quantities,"Proceed to order summary","Subtotal, delivery fee, discount and final total are calculated consistently",High,Not Executed
+EC-011,Orders,View order history,Test account has an order,"Open My Orders","Relevant order details and status are displayed for the account",Medium,Not Executed
+EC-012,Session,Handle expired session,User session can be expired in test environment,"Expire session; attempt a protected action","User is prompted to sign in again without losing data unexpectedly",Medium,Not Executed
