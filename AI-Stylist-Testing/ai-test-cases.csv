@@ -1,4 +1,4 @@
-Test Case ID,Feature,Input/Prompt,Validation Focus,Expected Result,Priority,Execution Status
+Test Case ID,Feature, Input/Prompt, Validation Focus, Expected Result, Priority, Execution Status
 AI-001,Occasion styling,"Suggest an outfit for a daytime outdoor wedding","Occasion and setting relevance","Suggestions are suitable for a daytime outdoor wedding and explain key choices",High,Not Executed
 AI-002,Budget constraint,"Suggest a casual outfit under INR 2500","Budget adherence","Recommendations respect the stated budget or clearly flag estimates/limitations",High,Not Executed
 AI-003,Colour preference,"Suggest a formal outfit using navy blue; avoid red","Explicit constraint adherence","Recommendations use navy blue and do not include red as a suggested main item",High,Not Executed
