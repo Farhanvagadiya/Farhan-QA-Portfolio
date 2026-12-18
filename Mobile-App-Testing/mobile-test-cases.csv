@@ -1,0 +1,11 @@
+Test Case ID,Platform,Module,Scenario,Steps,Expected Result,Priority,Execution Status
+MOB-001,Android/iOS,Install,Fresh install and first launch,"Install authorized test build; launch app","App installs and opens without crash; first-launch flow is correct",High,Not Executed
+MOB-002,Android/iOS,Login,Keyboard does not obscure submit action,"Open login; focus password field; show keyboard","Fields and primary action remain usable; screen scrolls appropriately",Medium,Not Executed
+MOB-003,Android/iOS,Network,Recover after network interruption,"Start a non-destructive page load; disable network; restore network","Clear error/retry behavior; app recovers without duplicate action",High,Not Executed
+MOB-004,Android/iOS,Navigation,Back navigation,"Navigate several screens; use platform back behavior","User returns to the expected prior screen without unexpected data loss",Medium,Not Executed
+MOB-005,Android/iOS,Session,Resume app after backgrounding,"Sign in; background app; reopen after a defined interval","Session behavior matches security and product requirements",High,Not Executed
+MOB-006,Android/iOS,Permissions,Decline optional permission,"Deny an optional permission when prompted","Core app remains usable; feature explains permission need if relevant",Medium,Not Executed
+MOB-007,Android/iOS,Notifications,Open app from notification,"Receive authorized test notification; tap it","Correct screen/content opens; no duplicate or broken navigation",Medium,Not Executed
+MOB-008,Android/iOS,Layout,Small-screen layout,"Open key screens on a supported small display","Text and controls remain visible and usable without overlap",Medium,Not Executed
+MOB-009,Android/iOS,Orientation,Rotate device where supported,"Rotate device on a supported screen","Layout adapts or orientation remains locked as specified",Low,Not Executed
+MOB-010,Android/iOS,Stability,Repeated app launch,"Force close and relaunch several times","App opens consistently without crash or corrupted state",High,Not Executed
