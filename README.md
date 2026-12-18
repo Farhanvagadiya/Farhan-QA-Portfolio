@@ -30,7 +30,7 @@ The projects and test data in this repository are **independent sample portfolio
 4. Replace illustrative results with your own observed execution results before presenting them as completed testing.
 
 ## Contact
-- LinkedIn: Add your LinkedIn profile URL
+- LinkedIn: https://www.linkedin.com/in/farhan-vagadiya/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bis2qUogASsm5ZgDLjQ3hxA%3D%3D
 - GitHub: https://github.com/Farhanvagadiya
 
 ---
